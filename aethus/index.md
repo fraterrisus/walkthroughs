@@ -261,7 +261,9 @@ You're also promptly granted several more Construction blueprints, including a [
 
 We did get to play with storage units a little bit during the Prologue, but for now, pick up some [Biomass](/aethus/items/#biomass), [Metal Scrap](/aethus/items/#metal-scrap), and [Building Material](/aethus/items/#building-material) from the Forge and dump them all into the crate you just built. Isn't it nice to get some inventory room back?
 
-- One other important note for interacting with storage facilities: `F` works similarly to a processing facility in that it will transfer everything in your inventory *that already exists in storage* into the storage facility. If you want to dump *everything* from your inventory into storage, use `ctrl-F` instead. `shift-F` continues to work in the other direction.
+{% infobox %}
+One other important note for interacting with storage facilities: `F` works similarly to a processing facility in that it will transfer everything in your inventory *that already exists in storage* into the storage facility. If you want to dump *everything* from your inventory into storage, use `ctrl-F` instead. `shift-F` continues to work in the other direction.
+{% endinfobox %}
 
 Next we'll learn how to use the crafting interface. The [Scrap Grill](/aethus/items/#scrap-grill) is a **crafting facility**; similar to processing facilities, they have a list of recipes that transform raw materials into output items and they have infinite storage. Crafting facilities learn how to make new things when you acquire a new recipe, either because the game grants it to you (like the recipe for [Grilled Cactus Fruit](/aethus/items/#grilled-cactus-fruit) you just learned) or through buying it from the [Trade Node](/aethus/items/#trade-node). Unlike processing facilities, crafting facilities have no input hopper for raw materials, and they won't make anything until you explicitly tell them to do so.
 

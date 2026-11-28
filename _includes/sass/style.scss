@@ -64,11 +64,23 @@ body {
   }
 
   blockquote {
-    background-color: #fee;
-    color: #744;
-    border-left: 3px solid #a77;
+    background-color: #eef;
+    color: #447;
+    border-left: 3px solid #77a;
     padding: 5px 10px;
     margin: 10px 15px;
+
+    &.info {
+      background-color: #efe;
+      color: #474;
+      border-left: 3px solid #7a7;
+    }
+
+    &.warning {
+      background-color: #fee;
+      color: #744;
+      border-left: 3px solid #a77;
+    }
 
     p {
       margin: 5px 0px;

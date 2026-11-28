@@ -48,7 +48,9 @@ Now let's get some magic for our magic users. From the Black Market go S to the 
 
 Speaking of sacrifices, let's go visit Irkalla. Due S of the Low Magic Shop there's a wall. Follow it with the right hand rule<sup>1</sup> and you'll find a door. Tucked into the larger space beyond that first room and past a few fights you'll find some "strange waters", or if you have *Town Lore* you'll get to read `(p94)`. There's also a statue `(p3)` of Our Lady of the Underworld, Irkalla. Sacrifice any object to her; the game makes a [Spirit check](/dragon-wars/#game-mechanics) vs 1d20, and if it's successful Irkalla is "pleased". If she is "silent", try again. 1S 1W of her statue are the Apsu Waters, which will take you into the Magan Underworld for the first time.
 
-> 1: The "right hand rule" of dungeon exploration is a metaphor that implies that you're touching the wall with your right hand as you move forward, so as the wall turns, you turn with it such that your right hand is always on the wall.
+{% infobox %}
+1: The "right hand rule" of dungeon exploration is a metaphor that implies that you're touching the wall with your right hand as you move forward, so as the wall turns, you turn with it such that your right hand is always on the wall.
+{% endinfobox %}
 
 This isn't a bad time for your first visit to the [Underworld](/dragon-wars/maps/magan-underworld/), but first a note: if you get into a random encounter down there, **run**. You'll need a light source, but *L:Mage Light* works just fine. Good things to find on this trip are the **Refresh Pool**, the **Slicer**, and the cache of items with the **Rusty Axe** (watch out for the monsters, tho). That's a major melee upgrade. Don't get scared by the -3 AV on the Axe; Ulrik's got 3 ranks in Axe which will cancel it out. Also check out **Exposition Cavern** near where you pick up the Slicer; take note of the argument between Irkalla and Nergal, then hightail it back to Purgatory.
 
@@ -247,7 +249,9 @@ Feel free to drop your Citizenship Papers any time. This is the only place you n
 
 Once you've dealt with the guards, step onto the bridge `(p13)`. It's infested with rats, and if you wait around long enough (hold down the ESC key for a while) you'll get jumped by a pack. They're worth 10 XP each and only have 1 HP<sup>2</sup>, so if you've got a cheap group-zap spell (a 1-point *S:Inferno* is your best value for money here, but you don't have that spell yet) this isn't a bad way to grind for experience. For now, 6 POW for *H:Elvar's Fire* is kind of a lot, but you can do pretty well running S to recharge, beating the guards, and then grinding against rats for a bit.
 
-> 2: In a funny quirk of the game's data, Rats! (yes, that's their name) actually have *zero* hit points, meaning that any attack that lands will kill them. There's no functional difference between this and 1 HP, but I find it entertaining.
+{% infobox %}
+2: In a funny quirk of the game's data, Rats! (yes, that's their name) actually have *zero* hit points, meaning that any attack that lands will kill them. There's no functional difference between this and 1 HP, but I find it entertaining.
+{% endinfobox %}
 
 Whenever you're done with that, you can exit to the N.
 
@@ -321,7 +325,9 @@ In the NW corner `(p102)` you sneak up on the guard. You can either fight them o
 
 Turning E and going N from there, you'll reach a large pit with an angry dragon in it and a hunchback trying to feed him. Ignore them<sup>3</sup> and go N and W. Turn S into the first door. There's a fight in the SE corner that you can probably handle, if you want. Go W again and find the tortured Druid that the prisoner was talking about. `(U)se` *Bandage* or a healing spell on him to get a password. (The password is spoiled on the [map page](/dragon-wars/maps/phoeban-dungeon/), by the way.)
 
-> 3: If you prevent the hunchback `(p104)` from throwing the prisoner into the pit to feed the dragon, the dragon destroys Phoebus `(p89)` and everyone in it, dropping you back in Dilmun with no more Phoebus. I suppose if you're stuck and can't figure out else how to get out of the dungeon, this'll do it, but you lose Berengaria. On the other hand, maybe you're the kind of sicko that finds it entertaining to allow the prisoner to be tossed into the pit. I won't judge. Not where you can hear it, anyway.
+{% infobox %}
+3: If you prevent the hunchback `(p104)` from throwing the prisoner into the pit to feed the dragon, the dragon destroys Phoebus `(p89)` and everyone in it, dropping you back in Dilmun with no more Phoebus. I suppose if you're stuck and can't figure out else how to get out of the dungeon, this'll do it, but you lose Berengaria. On the other hand, maybe you're the kind of sicko that finds it entertaining to allow the prisoner to be tossed into the pit. I won't judge. Not where you can hear it, anyway.
+{% endinfobox %}
 
 Go back the way you came, but pass the jailer's room and go W, S, W, and N. The large open room has a chest in the NW corner with some low-value stuff: a Mace, a few Daggers, a Battle Axe, Leather, Scale, Chain... and a Shovel. You can use the Shovel to dig out the cave-in later on your way out of here if you want, but if you have *Climb* you can ignore this chest entirely. Depending on how thoroughly you're playing, you might also need the suit of Chain for your back-row mages.
 
@@ -349,7 +355,9 @@ If you bump into any walls or do something dumb like try to *Pickpocket* the gua
 
 *H:Ice Chill* isn't as strong as *H:Fire Light* but it hits at 50', *S:Disarm Trap* will come in handy very soon (although it does the same thing as *H:Sense Traps*), and *S:Radiance* is just a shorter-duration version of *L:Mage Light*. There's also another Healing Potion (*S:Heal*), a Runed Flail (1d20, +2 AV, +1 AC), a Grey Arrow (1d20), and $500, which is nice, because you can't sell these Healing Potions for some reason.
 
-> 4: The game doesn't handle the lock on this chest in the usual way — it works more like a [door](/dragon-wars/#game-mechanics) — and as a result, it doesn't remember that you've looted this chest. You can come back an infinite number of times to get multiple copies of the loot. In particular, Healing Potions are great to have around (it's a zero-power healing spell that anybody can "cast"!) and if you're still using bows in the back line, you can't get any better than the Grey Arrows for damage. And if for some reason you need to farm gold, you can collect $500 and sell the Runed Flail for $1000.
+{% infobox %}
+4: The game doesn't handle the lock on this chest in the usual way — it works more like a [door](/dragon-wars/#game-mechanics) — and as a result, it doesn't remember that you've looted this chest. You can come back an infinite number of times to get multiple copies of the loot. In particular, Healing Potions are great to have around (it's a zero-power healing spell that anybody can "cast"!) and if you're still using bows in the back line, you can't get any better than the Grey Arrows for damage. And if for some reason you need to farm gold, you can collect $500 and sell the Runed Flail for $1000.
+{% endinfobox %}
 
 Now cross the bridge. You have two choices:
 
@@ -584,7 +592,9 @@ Now you can explore the buildings. Along the W shore there's some beach gear, in
 
 Visit the ring of rooms in the center of the map. The NW room contains a dwarf who gives you some information `(p81)` about the Dwarf Clan Hall that will make more sense later<sup>5</sup>. In the E there's a mad woman who says the King is near; she's correct, but unhelpful. The S room has a sad jester. 1E of him there's a secret door in the N wall that leads to the skeleton of King Drake of Kingshome `(p80)`. So the old man is actually dead, eh? That explains a lot, and confirms the suspicions of *literally everyone you've ever met* about how Namtar is more than just the "court sorcerer".
 
-> 5: Next time you're free to move about King's, if you were to go find the Dwarf Ruins you would discover a statue that doesn't have any eyes, which corroborates Josephina's story here. Furthermore, once you [free Irkalla](#rescuing-irkalla-magan-underworld) in a few sections, she mentions a dwarven forge, which resides in that same Clan Hall. But we need to repair the statue first, so we'll make sure to keep an eye out... er, poor choice of words. We'll keep our eyes peeled... nope. We'll look out for... dang, this is hard.
+{% infobox %}
+5: Next time you're free to move about King's, if you were to go find the Dwarf Ruins you would discover a statue that doesn't have any eyes, which corroborates Josephina's story here. Furthermore, once you [free Irkalla](#rescuing-irkalla-magan-underworld) in a few sections, she mentions a dwarven forge, which resides in that same Clan Hall. But we need to repair the statue first, so we'll make sure to keep an eye out... er, poor choice of words. We'll keep our eyes peeled... nope. We'll look out for... dang, this is hard.
+{% endinfobox %}
 
 As the paragraph strongly hints, make sure you take the king's Signet Ring. The Jewels are worth $4000 but have no other use. There's another secret door to the S of the king with a locked chest (difficulty 2). You don't need the Luck Wand (casts *L:Luck*, but it's out of charges) or the Mega Bolt (1d20, but why are you carrying a Crossbow?). The Magic Bow (70', +4 AV) is the best bow in the game in terms of range and AV; it's worth hanging onto. The Grand Sword is an okay two-hander (2d12, +1 AV) but requires STR 22. The Crush Mace (4d10) does twice the damage of the Druid's Mace (1d20, +2 AV, +2 AC) but doesn't have the benefits. (Remember that the Druid's Mace is useful as a magic item, even if you don't use it as a weapon.)
 

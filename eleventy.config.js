@@ -28,6 +28,18 @@ export default async function(eleventyConfig) {
 </a>`;
   });
 
+  eleventyConfig.addPairedShortcode("infobox", function(content) {
+    return `<blockquote class="info">
+${content}
+</blockquote>`
+  });
+
+  eleventyConfig.addPairedShortcode("warnbox", function(content) {
+    return `<blockquote class="warning">
+${content}
+</blockquote>`
+  });
+
   eleventyConfig.addPairedShortcode("aethusitem", function(content, name, ...img) {
     var result = '<div class="aethus-icons">';
     if (img.length === 0) { img = [name]; }

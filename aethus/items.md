@@ -1247,7 +1247,7 @@ Used to make [Fancy Fish Stew](#fish-stew) instead of just the regular stuff. Yo
 
 *Cost (for 2x):* 2x [Mining Explosive](#mining-explosives), 2x [Glowing Bulb](#glowing-bulb), 3x [Hive Mycelia](#hive-mycelia)
 
-Let's use *explosives* as a distribution mechanism for an antibiotic agent; what could possibly go wrong? You'll need six or so of these to fully explore Mu, plus a handful of other places throughout the Lost World.
+Let's use *explosives* as a distribution mechanism for an antibiotic agent; what could possibly go wrong? You'll need six or so of these to fully explore Mu, plus a handful of other places throughout the Lost World. If you make too many, you can [recycle](#recycling-station) two at a time to get the raw materials back.
 
 {% endaethusitem %}
 {% aethusitem 'High-Voltage Converter' %}
@@ -2027,7 +2027,7 @@ Used to make all sorts of [Injectors](#injector). You can also cultivate one in 
 
 *Aethus* is pretty big on recycling. You can dismantle anything you've built at any time and recover 100% of the materials used to build it. Likewise, if you build one of these, you can feed any* crafted item in and get back all of the constitutent parts back. This is especially powerful with "recursive" items like [Drill Bits](#drill-bit) or [Terraforming Charges](#terraforming-charge).
 
-\*: Doesn't work on *everything*, but works on most things. You can't recycle food, or anything that you produce two at a time (like Injectors). But it does work on things you scavenge if they *could* be crafted, like [Focusing Lenses](#focusing-lens).
+\*: Doesn't work on *everything*, but works on many things. You can't recycle food or Injectors, but it does work on things you scavenge if they *could* be crafted, like [Focusing Lenses](#focusing-lens).
 
 {% endaethusitem %}
 {% aethusitem 'Refined Sugar' %}
@@ -2208,7 +2208,7 @@ This is where it's at for power generation, until you start making your own [nuc
 
 *Power:* +10
 
-Much better than building tons of generators.
+Much better than building tons of [generators](#biomass-generator) or a [wind farm](#horizontal-wind-turbine).
 
 {% endaethusitem %}
 {% aethusitem 'Solazine' %}
@@ -2574,7 +2574,7 @@ Used to craft [Chill Cola](#chill-cola) at the [Cooking Station](#cooking-statio
 
 *Power:* +8
 
-Generally a better option than its [Horizontal](#horizontal-wind-turbine) sibling unless you are extremely resource-limited. In which case you should probably fix that, rather than skimping on spending resources to power your Outpost.
+Generally a better option than its [Horizontal](#horizontal-wind-turbine) sibling. But it might not be worth dropping the cash on the blueprint, and by the time you collect it from Chapman's quarters you already have [Solar Panels](#solar-panel-s) which are better but harder to build.
 
 {% endaethusitem %}
 {% aethusitem 'Vitaglass' %}

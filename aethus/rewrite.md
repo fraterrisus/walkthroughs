@@ -1,36 +1,3 @@
-### Upgrades
-
-Mining Laser Crystal (I through IV): power x2, x3, x4, x5
-
-Oxygen Filters (I through III): halves oxygen consumption
-
-Leg Servos: speed +10%
-
-Adrenaline Injectors: sprinting speed +10%
-
-Air Tank Expansion (I - III): 165, 215, 315
-
-Storage Expansion (I - IV): +20, +30, +40, +50
-
-Shock Absorbers: fall distance +50%
-
-Electrostatic Field: dirty suit half as fast
-
-GEM Chip: find gems +10% more often
-
-Construction Drone: build mode
-
-Excavation Lights: chassis lights for Roland
-
-Gravity Tether Range (I - II): +25%, +25%
-
-Gravity Tether Strength (I - II): x2, x4
-
-Battery Capacity (I - III): +25%, +25%, +50%
-
-Energy Recycling (I - III): refresh rate 0.25s(0), 0.20s(1), 0.15s(2), 0.10s(3)
-
-Prospecting Lens (I - II): prospecting attempts +2, +2
 
 ### Lost World: Facility Kappa
 

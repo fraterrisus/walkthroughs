@@ -57,9 +57,9 @@ You find bones by fishing (using [Fishing Lures]()) near Lambda, as Maeve sugges
 
 One other thing: if you gather a complete set of [Ancient Parts](), you can middle-click to `(U)se` them and generate a dinosaur skeleton of your own to decorate your outpost!
 
-## Buried Memories
+## Buried Memories <!-- {.main_quest} -->
 
-*Trigger:* Complete [Great Green Glow](#great-green-glow) by exiting Tau's airlock for the first time.
+*Trigger:* Complete [Great Green Glow](#great-green-glow) by exiting Tau's airlock for the first time and unlocking the first set of Roland's stub memories.
 
 *Goals:*
 
@@ -126,7 +126,7 @@ One other thing: if you gather a complete set of [Ancient Parts](), you can midd
 
 *Reward:* A completely random blueprint, which might be customization, construction, or crafting.
 
-## Existence in Flux
+## Existence in Flux <!-- {.main_quest} -->
 
 *Trigger:* Roland freaks out when an unexpected outsider appears on your comms channel, right after you install Stanley into the AI Core Containment facility (see [Bare Metal](#bare-metal)).
 
@@ -138,7 +138,7 @@ One other thing: if you gather a complete set of [Ancient Parts](), you can midd
 4. Construct a Matter Transporter using the blueprints from inside Chapman's crate.
 5. Teleport to "Omicron" using code `TP-0M1`.
 
-## Finding the Cure
+## Finding the Cure <!-- {.side_quest} -->
 
 *Trigger:* Enter the infected portion of Facility Theta.
 
@@ -201,7 +201,7 @@ Bladestones can be somewhat tricky to find. Bladestone Nodes are obviously a gre
 
 *Goal:* Find or craft a Power Cell and repair the elevator.
 
-## Going Solo
+## Going Solo <!-- {.main_quest} -->
 
 *Trigger:* Complete [Existence in Flux](#existence-in-flux) by taking the Matter Transporter for the first time.
 
@@ -329,7 +329,7 @@ Bladestones can be somewhat tricky to find. Bladestone Nodes are obviously a gre
 
 *Goal:* Find the "back door" exit from the caves that brings you out by the Bloodfall.
 
-## Manufactory
+## Manufactory <!-- {.side_quest} -->
 
 *Trigger*: Look at the process control console in the Operations Room at Tau.
 
@@ -463,7 +463,7 @@ Meteorite, of course, can only be found in the area immediately around Delta.
 6. Use the Covert Comms Antenna to call Trudy.
 7. Run like hell to the landing pad at Sigma and board the cargo drone.
 
-## Underground Expansion
+## Underground Expansion <!-- {.side_quest} -->
 
 *Trigger:* Find your first Buildkit near a power relay on the far side of the bridge from Rho.
 
@@ -472,7 +472,7 @@ Meteorite, of course, can only be found in the area immediately around Delta.
 1. Return to your outpost to learn how to use Buildkits.
 2. Reach RAPP-4, buy the plans for the Expedition Hub (which is listed as RAPP-3, weirdly), and construct one.
 
-## Under the Table
+## Under the Table <!-- {.main_quest} -->
 
 *Trigger:* Complete [Going Solo](#going-solo) by returning to your outpost after restoring the power at Rho.
 

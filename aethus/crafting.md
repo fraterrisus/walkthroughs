@@ -1,15 +1,19 @@
 ---
 toc:
   enabled: true
+  h_min: 2
+  h_max: 3
 ---
 
 # Crafting
 
-*Aethus* is, at its core, a farming and crafting game. The core game loop involves going out into the world and collecting resources, then using equipment to turn those resources into things you can use to explore further.
+*Aethus* is, at its core, a farming and crafting game. The core game loop involves going out into the world and collecting resources, then using equipment to turn those resources into things you can use to explore further. This page lists all of the crafting and processing facilities as well as the recipes that you'll learn throughout the game.
 
-Quantities in parentheses are the discount you get if you place your workbenches in a Manufacturing Habitat.
+## Crafting Facilities
 
-## Crafting Bench
+Quantities in parentheses reflect the discount you get for placing your workbenches in a Manufacturing Habitat.
+
+### Crafting Bench
 
 | In                                                         | Out                         |
 | ------------------------------------------------------------ | -------------------------- |
@@ -36,7 +40,7 @@ Quantities in parentheses are the discount you get if you place your workbenches
 | 4x (3x) Kalynite Bar                                         | 1x Fuel Rod Mould          |
 | *2x (1x) Depthane Bar, 1x Crystal Electronics, 2x (1x) Power Cell, 2x Coolant, 3x (2x) Camberflex* | *1x Cognative Link Module* |
 
-## Electronics Workbench
+### Electronics Workbench
 
 | In                                                         | Out                           |
 | ------------------------------------------------------------ | ---------------------------- |
@@ -68,7 +72,9 @@ Quantities in parentheses are the discount you get if you place your workbenches
 | 1x Kalynite Drill Bit, 2x Meteorite Frame, 3x Microcircuits | 1x Meteorite Drill Bit       |
 | 1x Meteorite Drill Bit, 2x Tangrite Bar, 1x Tangrite Frame, 2x Microcircuits, 4x Foucer Crystals | 1x Tangrite Drill Bit        |
 
-## Cooking Station
+### Cooking Station
+
+The Scrap Grill can also produce some of these recipes.
 
 | In                                                         | Out                      |
 | ------------------------------------------------------------ | ----------------------- |
@@ -98,7 +104,7 @@ Quantities in parentheses are the discount you get if you place your workbenches
 
 You can also "use" a Deepmussel in your inventory to produce 1x Fish Flesh.
 
-## Biology Lab
+### Biology Lab
 
 | In                                                         | Out                                   |
 | ------------------------------------------------------------ | ------------------------------------ |
@@ -119,7 +125,7 @@ You can also "use" a Deepmussel in your inventory to produce 1x Fish Flesh.
 | 1x Deepmussel, 2x Swampwheat, 10x Biomass            | 1x Aquaculture Pack (Deepmussel)     |
 | 1x Heatshrimp, 2x Korvo Leaf, 10x Biomass            | 1x Aquaculture Pack (Heatshrimp)     |
 
-## Expedition Hub
+### Expedition Hub
 
 | In                                                         | Out                                       |
 | ------------------------------------------------------------ | ---------------------------------------- |
@@ -131,7 +137,11 @@ You can also "use" a Deepmussel in your inventory to produce 1x Fish Flesh.
 | 1x Empty Buildkit, 10x Magmasafe Material, 2x Tangrite Frame, 1x Advanced Electronics, 1x High-Voltage Converter, 15x Oxite | 1x AtmoDome Buildkit   |
 | 1x Empty Buildkit, 10x Magmasafe Material, 2x Tangrite Frame, 1x Advanced Electronics, 1x High-Voltage Converter, 15x Radiotropic Mushroom | 1x AtmoDome (RadProtect) Buildkit   |
 
-## Stone Crusher
+## Processing Facilities
+
+### Scrap Forge
+
+### Stone Crusher
 
 | In                             | Out                                                 |
 | -------------------------------- | -------------------------------------------------- |
@@ -142,14 +152,14 @@ You can also "use" a Deepmussel in your inventory to produce 1x Fish Flesh.
 | 4x Lavastone, 2x Camberflex  | 3x Reinforced Material                             |
 | 3x Lavastone, 1x Unstabilite | 3x Reinforced Material                             |
 
-## Regolith Printer
+### Regolith Printer
 
 | In                | Out                   |
 | ------------------- | -------------------- |
 | 5x Regolith         | 1x Building Material |
 | 10x Regolith chunks | 1x Building Material |
 
-## Basic Smelter
+### Basic Smelter
 
 | In            | Out                            |
 | --------------- | ----------------------------- |
@@ -157,23 +167,43 @@ You can also "use" a Deepmussel in your inventory to produce 1x Fish Flesh.
 | 2x Kalynite Ore | 1x Kalynite Bar               |
 | 2x Kaloxite Ore | 1x Kalynite Bar, 3x Oxite |
 
-## Standard Smelter
+### Standard Smelter
 
-| In                                            | Out               |
+| In                                              | Out              |
 | ----------------------------------------------- | ---------------- |
-| 4x Meteorite, 3x Kalynite Ore, 2x Oxite | 1x Meteorite Bar |
+| 4x Meteorite, 3x Kalynite Ore, 2x Oxite         | 1x Meteorite Bar |
 | 3x Tangrite Ore                                 | 1x Tangrite Bar  |
-| 2x Tangrite Ore, 2x Kaloxite Ore            | 1x Tangrite Bar  |
+| 2x Tangrite Ore, 2x Kaloxite Ore                | 1x Tangrite Bar  |
 | 3x Gold Ore                                     | 1x Gold Bar      |
 | 10x Jaspite Ore                                 | 1x Jaspite Bar   |
 | 5x Depthane Ore                                 | 1x Depthane Bar  |
 
-## Superheating Kiln
+### Superheating Kiln
 
-| In                                                         | Out                     |
-| ------------------------------------------------------------ | ---------------------- |
-| 1x Kalynite Ore                                              | 2x Silica              |
-| 6x Silica, 12x Foucer Crystals, 1x Oxite             | 2x Hardened Glass      |
-| 5x Deepstone, 3x Mycelial Biomass                        | 2x Reinforced Material |
-| 1x Wormwood, 1x Lifeshroom, 1x Building Material     | 3x Reinforced Material |
+| In                                                     | Out                    |
+| ------------------------------------------------------ | ---------------------- |
+| 1x Kalynite Ore                                        | 2x Silica              |
+| 6x Silica, 12x Foucer Crystals, 1x Oxite               | 2x Hardened Glass      |
+| 5x Deepstone, 3x Mycelial Biomass                      | 2x Reinforced Material |
+| 1x Wormwood, 1x Lifeshroom, 1x Building Material       | 3x Reinforced Material |
 | 2x Reinforced Material, 10x Lavastone, 2x Depthane Ore | 2x Magmasafe Material  |
+
+### Grow Bed
+
+Output quantities vary but are generally in the 2-5 range; if your Grow Beds are in a Greenhouse Habitat, you get better (but still random) rates of return. Often times a Seed will only return a new Seed if you're inside a Greenhouse.
+
+| In | Out |
+| ---- | ---- |
+| Cave Mushroom | Cave Mushroom |
+| \*Cleansed Mycelia | Inert Mycelia |
+| Glowtus Seed | Glowtus Plant, Glowtus Seed, Biomass |
+| Korvo Seed | Korvo Leaves, Korvo Seed |
+| Lifeshroom | Lifeshroom |
+| Mouldshroom | Mouldshroom |
+| Queen Mycelia | \*\*Hive Mycelia, Mycelial Biomass |
+| \*Sugarplant Seed | Sugarplant |
+| Swamp Wheat | Swamp Wheat |
+
+\*: See Biology Lab for crafting recipes for these items.
+
+\*\*: Queen Mycelia produce larger-than-average results.

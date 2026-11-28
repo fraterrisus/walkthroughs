@@ -1,3 +1,14 @@
+---
+toc:
+  enabled: yes
+  h_min: 2
+  h_max: 2
+---
+
+# Missions
+
+Broadly speaking, *Aethus* is organized into a <span class="main_quest">main plot</span> and a series of <span class="side_quest">side quests</span>. For fun, you also get a bunch of <span class="fetch_quest">fetch quests</span> from Trudy that earn you credits and other rewards. All of the game's quests are arranged on this page in alphabetical order and color coded according to how important they are to the plot.
+
 ## Access Denied <!-- {.side_quest} -->
 
 *Trigger:* Find the sun shade near the big crater on the surface and the code-locked crate inside.

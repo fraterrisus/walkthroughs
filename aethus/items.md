@@ -609,9 +609,10 @@ Displays a virtual representation of your Outpost, which is kinda cute.
 *Where:* Constructed (Structures).
 
 *Blueprints:* Mostly purchased at the [Trade Node](#trade-node).
+- *Short:* granted when you build your first [RTG](#rtg)
 - *Micro:* $250, RAPP-0
 - *Connector:* $300, RAPP-1
-- *45°:* A chest at the back of the Outer Caves.
+- *45°:* A chest at the back of the Facility Alpha area.
 - *90°:* A chest up on the hill behind Delta, or $500 each (RAPP-1).
 - *Three-way, Four-way:* $1250 each, RAPP-1
 

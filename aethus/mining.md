@@ -1,18 +1,10 @@
 # Mining
 
-| Region | Stone | Ore / Geode | Gemstone |
-| ---- | ---- | ---- | ---- |
-| Caves       | Sandstone | Kalynite | Dust Ruby |
-| Caves       |           | Kaloxite | Pangimony |
-| Crater      | Meteor Glass | Meteorite | Black Diamond |
-| Crater      |              | Gold | Sky Sapphires |
-| Lost World  | Deepstone    | Tangrite | Bladestone |
-| Lost World  |              | Jaspite | Bladestone |
-| Lost World  |              | Swamp | Vitaglass |
-| Magma Rifts | Lavastone    | Depthane | Depthane's Heart |
-| Magma Rifts |              | Quarinium | Miner's Bane |
-| Magma Rifts |              | Strange | Strange Ore (no gems) |
+*Aethus* is, at its core, a mining simulator. (Or a farm-and-craft game, if you prefer.) Since the main goal is to gather raw materials so you can process them into other things, learning which regions produce which raw materials is critical to beating the game.
 
+## Nodes and Collectables
+
+The main method for collecting materials is to mine them from Nodes. Many other useful things, usually plant life, can be gathered straight off the ground.
 
 ### Outside
 Where you build your Outpost.
@@ -112,12 +104,9 @@ On the far side of the gondola
 - **Depthane Node** (red): Lavastone, Depthane Ore, Camberflex, Strange Geode
 - **Depthane Heart Node** (pink): Lavastone, Depthane's Heart, Depthane Geode
 
-### Endgame: Kryptos
-You're indoors, so there's nothing to mine here
-
 ## Drills and Mining Lasers
 
-Drills in the Caves and lasers in the Lost World require a **Model 1** Cargo Drone if you want them to deliver materials straight to your Outpost; lasers in the Magma Rifts require a **Model 2** drone.
+You'll also discover a series of automated mining facilities throughout your travels, which are capable of producing raw materials on their own. Enable them with a [Drill Bit](/aethus/items/#drill-bit) or a [Focusing Lens](/aethus/items/#focusing-lens) and watch them gather materials; stick a [Cargo Drone](/aethus/items/#cargo-drone) in them and they'll deliver the raw materials straight to your outpost.
 
 | Where | Required | Produces |
 | ----- | -------- | -------- |
@@ -135,6 +124,8 @@ Drills in the Caves and lasers in the Lost World require a **Model 1** Cargo Dro
 | Rifts, Hades | Depthane Lens | Lavastone, Depthane's Heart |
 
 ## Fishing
+
+Once you discover ARC's [Anti-Gravity Tech](/aethus/items/#anti-gravity-tech) and the associated [Fishing Lures](/aethus/items/#fishing-lure), you can throw Lures at bodies of liquid in order to "fish" for items. Each location has its own list of items that it (randomly) produces when you go fishing.
 
 ### Outside, Caves: Alpha
 

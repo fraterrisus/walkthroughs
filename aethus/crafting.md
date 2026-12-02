@@ -72,9 +72,14 @@ Quantities in parentheses reflect the discount you get for placing your workbenc
 | 1x Kalynite Drill Bit, 2x Meteorite Frame, 3x Microcircuits | 1x Meteorite Drill Bit       |
 | 1x Meteorite Drill Bit, 2x Tangrite Bar, 1x Tangrite Frame, 2x Microcircuits, 4x Foucer Crystals | 1x Tangrite Drill Bit        |
 
-### Cooking Station
+### Scrap Grill
 
-The Scrap Grill can also produce some of these recipes.
+| In                                                         | Out                      |
+| ------------------------------------------------------------ | ----------------------- |
+| 1x Cactus Fruit, 1x Biomass                              | 1x Grilled Cactus Fruit |
+| 5x Mushroom, 1x Bottled Water (S), 2x Biomass        | 1x Basic Mushroom Soup  |
+
+### Cooking Station
 
 | In                                                         | Out                      |
 | ------------------------------------------------------------ | ----------------------- |
@@ -139,7 +144,11 @@ You can also "use" a Deepmussel in your inventory to produce 1x Fish Flesh.
 
 ## Processing Facilities
 
-### Scrap Forge
+### Makeshift Forge
+
+| In | Out |
+| --- | --- |
+| 2x Metal Scrap, 1x Biomass | 1x Building Material |
 
 ### Stone Crusher
 
@@ -201,6 +210,7 @@ Output quantities vary but are generally in the 2-5 range; if your Grow Beds are
 | Lifeshroom | Lifeshroom |
 | Mouldshroom | Mouldshroom |
 | Queen Mycelia | \*\*Hive Mycelia, Mycelial Biomass |
+| Radiotrophic Mushrooms | Radiotrophic Mushrooms |
 | \*Sugarplant Seed | Sugarplant |
 | Swamp Wheat | Swamp Wheat |
 

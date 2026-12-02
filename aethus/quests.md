@@ -87,7 +87,7 @@ One other thing: if you gather a complete set of [Ancient Parts](), you can midd
 11. Find Seam X-5.
 12. Enter the Habitat inside X-5 and do a Suit Scan.
 
-## Crystal Clear
+## Crystal Clear <!-- {.main_quest} -->
 
 *Trigger:* Complete [Bridge to the Past](#bridge-to-the-past) by reaching Mining Facility Hades.
 
@@ -101,7 +101,7 @@ One other thing: if you gather a complete set of [Ancient Parts](), you can midd
 6. Craft three Programmable Splices and stick one in each of the automated mining lasers.
 7. Find Facility Sigma, now that the crystal is out of the way.
 
-## Data Diggers
+## Data Diggers <!-- {.main_quest} -->
 
 *Trigger:* Complete [Crystal Clear](#crystal-clear) by exploring past the Aetherium crystal and spotting Sigma directly.
 
@@ -161,7 +161,7 @@ One other thing: if you gather a complete set of [Ancient Parts](), you can midd
 
 *Goal:* Collect and eat a Cactus Fruit.
 
-## From Alpha to Omega
+## From Alpha to Omega <!-- {.main_quest} -->
 
 *Trigger:* Complete [Turning the Tables](#turning-the-tables) by flying the cargo drone from Sigma to Omega.
 
@@ -204,7 +204,7 @@ First, build a Scrap Grill. Then use the crafting interface to produce a Grilled
 
 *Reward:* $7000, which seems like a lot, but Bladestones go for $1000 each on the open market so it's not really that much of a premium.
 
-Bladestones can be somewhat tricky to find. Bladestone Nodes are obviously a great source, if you can find them. Other nodes will drop them, but only rarely. Also, several types of geode produce Bladestones when you crack them open, so if you haven't already completed Lambda and built yourself a [Prospecting Bench]() this might be a good time to do it.
+Bladestones can be somewhat tricky to find. Bladestone Nodes are obviously a great source, if you can find them. Other nodes will drop them, but only rarely. Also, several types of geode produce Bladestones when you crack them open, so if you haven't already completed Lambda and built yourself a [Prospecting Bench]() this might be a good time to do it.
 
 ## Going Down <!-- {.side_quest} -->
 
@@ -237,7 +237,7 @@ Bladestones can be somewhat tricky to find. Bladestone Nodes are obviously a gre
 
 3. Smelt a Kalynite Bar, construct a Crafting Bench, then make Mining Explosives and use them to clear the rockfall.
 
-## Great Green Glow
+## Great Green Glow <!-- {.main_quest} -->
 
 *Trigger:* Complete [Into the Rifts](#into-the-rifts) by hopping down the cliff face beyond Rho and getting close to the disconnected Power Relays leading you towards Tau. Just visiting the atmosphere generator isn't enough; you need to hop a little closer before the mission will start.
 
@@ -250,7 +250,7 @@ Bladestones can be somewhat tricky to find. Bladestone Nodes are obviously a gre
 5. Get rid of the radioactive green goop in front of the Airlock by running the Waste Disposal process.
 6. Exit Tau via the Airlock.
 
-## The Heat is On
+## The Heat is On <!-- {.side_quest} -->
 
 *Trigger:* Enter the Climber Room of Omicron.
 
@@ -291,7 +291,7 @@ Bladestones can be somewhat tricky to find. Bladestone Nodes are obviously a gre
 5. Find Facility Kappa and the elevator down into the water.
 6. Investigate the Kappa Dam.
 
-## Into the Rifts
+## Into the Rifts <!-- {.main_quest} -->
 
 *Trigger:* Complete [Under the Table](#under-the-table) by buying your first upgrade from the Black Market.
 
@@ -312,7 +312,7 @@ Bladestones can be somewhat tricky to find. Bladestone Nodes are obviously a gre
 1. Enter the Undersea Dam Control Room and activate the Draining Protocol.
 1. Explore Facility Kappa and learn the truth about Stanley.
 
-## Kryptos
+## Kryptos <!-- {.main_quest} -->
 
 *Trigger:* Complete [Data Diggers](#data-diggers) by reading the data on the Sigma communications terminal.
 
@@ -366,7 +366,7 @@ Eggs are found in the Caverns near Beta and Delta. They can be hard to spot insi
 
 *Goal:* Build a Dew Catcher.
 
-## The Motherlode
+## The Motherlode <!-- {.side_quest} -->
 
 *Trigger:* Step onto the central platform between the two metal bridges inside Seam X-5.
 
@@ -403,7 +403,7 @@ Meteorite, of course, can only be found in the area immediately around Delta.
 
 *Goal:* Construct a Regolith Printer in your Habitat. (Requires completing [Power Up](#power-up).)
 
-## Sins of the Grandfather
+## Sins of the Grandfather <!-- {.main_quest} -->
 
 *Trigger*: Complete [Buried Memories](#buried-memories) by listening to your Grandad's message to you.
 
@@ -425,7 +425,7 @@ Meteorite, of course, can only be found in the area immediately around Delta.
 3. Craft an RTG Reactor Core, bring it to Lambda, and repair the reactor using the ARMS unit.
 4. Explore the rest of Lambda and find the plans for the Prospecting Bench.
 
-## Spring Fling
+## Spring Fling <!-- {.seasonal_quest} -->
 
 *Trigger*: A special Easter 2026 quest line. Shows up after you explore Iota then return to Tau.
 
@@ -460,7 +460,7 @@ Meteorite, of course, can only be found in the area immediately around Delta.
 3. Craft a Strange Fuel Rod using the particle accelerator at Iota and the manufacturing process at Tau and insert it into the drone.
 4. Return to the outpost to come up with a new plan.
 
-## Turning the Tables
+## Turning the Tables <!-- {.main_quest} -->
 
 *Trigger:* Complete [Kryptos](#kryptos) by listening to the fourth stub memory.
 
@@ -492,6 +492,12 @@ Meteorite, of course, can only be found in the area immediately around Delta.
 1. Use a Suit Scan to contact the Resistance.
 2. Build a Black Market node.
 3. Sell the Hardened Drive from Lisa Chapman's quarters and purchase the Module Decoder upgrade.
+
+## Volatile Shipment <!-- {.side_quest} -->
+
+*Trigger:* Get through the Rockfall and find the Crate on the other side.
+
+*Goal:* Find the code to open the crate (it's in Delta), then do so.
 
 ## The Way Opens <!-- {.main_quest} -->
 

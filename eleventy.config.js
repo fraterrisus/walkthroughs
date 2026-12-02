@@ -18,6 +18,17 @@ export default async function(eleventyConfig) {
     return sass.compileString(code).css;
   });
 
+  eleventyConfig.addShortcode("area-map", function(game, name, caption) {
+    return `<figure>
+<a href="/${game}/${name}.png">
+<img src="/${game}/${name}-thumb.png" alt="Area Map" />
+</a>
+<figcaption>
+${caption}
+</figcaption>
+</figure>`;
+  });
+
   eleventyConfig.addShortcode("map-svg", function(game, name) {
     const src = `/${game}/svg/${slugify(name)}.svg`;
     const alt = `Map of ${name}`;

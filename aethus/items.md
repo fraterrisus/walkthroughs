@@ -148,7 +148,7 @@ Combine one fish, ten Biomass, and two of some random other thing to make a Pack
 
 *Where:* Constructed (Production).
 
-*Blueprint:* The fishing habitat between Iota and Omicron: cross both bridges from Tau, turn East, _don't_ turn North towards Omicron, and keep going. Bring Power Relays with you. Or, $5000/$5500 at RAPP-3.
+*Blueprint:* The fishing habitat between Iota and Omicron. Or, $5000/$5500 at RAPP-3.
 
 *Cost:* 10x [Reinforced Material](#reinforced-building-material), 1x [Advanced Electronics](#advanced-electronics), 1x [Microcircuits](#microcircuits)
 
@@ -2753,13 +2753,15 @@ Gemstones come in three varieties (normal, superior, and flawless) and therefore
 
 In the second half of the game, you're tasked with finding Gaia Data Servers, downloading their data onto a [Hardened Storage Drives](#hardened-storage-drive), and bringing that data back to the [Black Market](#black-market) to sell. Here are the various Data Servers and the price they fetch (in Black Market credits, of course). These are sorted by facility, not in the order that you find them.
 
+Note that you find the Iota drive right before you build the Covert Comms Antenna; building that *doubles* the value of drives you sell at the Black Market, so it behooves you to hold onto it until after you talk to the Resistance.
+
 | Facility | Room | Credits |
 | :-: | --- | --: |
 | Delta     | Central Hub | $75 |
 | Epsilon   | Lisa Chapman's quarters | $150 |
 | Epsilon   | Control Room | $75 |
 | Theta     | Central Hub | $75 |
-| Iota      | Station Master's Office | $150 |
+| Iota      | Station Master's Office | $150/$300 |
 | Kappa     | AI Room | $75 |
 | Undersea Dam | Control Center | $75 |
 | Kryptos   | Medical Control | $300 |

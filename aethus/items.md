@@ -7,13 +7,11 @@ toc:
 
 # Things and Stuff
 
-A list of every* item in the game and where and how to find it, craft it, or build it. I have grouped some things together for convenience, but for the most part this list is in alphabetical order. Check for "Variants" if you can't find the thing you're looking for.
+A list of every* item in the game and where and how to find it, craft it, or build it. I have grouped some things together for convenience, but for the most part this list is in alphabetical order. Check for "Variants" if you can't find the thing you're looking for. (\*: I didn't bother including Decorations or Customization items.)
 
-\*: I didn't bother including Decorations, and there are still a number of ephemeral / plot items I need to add.
+If a discount is available (for having a facility in the correct Habitat), the reduced cost is shown in parentheses.
 
-If a discount is available (for having a crafting facility in the correct Habitat), the reduced cost is shown in parentheses.
-
-*Blueprints* haven't been added for every item yet; if it says "RAPP" that means it is available for purchase from the Trade Node at the given level of the Resource Acquisition Partner Program. You'll probably be at RAPP-3 when ARC imposes a 10% tariff, so RAPP-3 prices are listed before/after the tariff, but RAPP-4 and -5 prices are all post-tariff. (Anything you haven't purchased at a lower level is also subject to the tariff, I'm just not listing it here.)
+A reminder that the "RAPP" is the Resource Acquisition Partner Program, also known as ARC's supermarket loyalty card. You must reach the listed RAPP level before you can purchase the blueprint from the Trade Node. Somewhere after you reach RAPP-3, ARC will impose a tariff and all the prices will go up by 10%; items on this list that are available at RAPP-3 list before and after prices, but everything at RAPP-4 and RAPP-5 are post-tariff. (Anything from a lower level that you haven't purchased is also subject to the tariff; I just don't list those prices here.)
 
 ## Item-o-pedia
 
@@ -237,13 +235,6 @@ Essential, in that if you don't sleep the game will nag you (and eventually star
 *Cost:* 2x [Building Material](#building-material)
 
 {% endaethusitem %}
-{% aethusitem 'Biodome' %}
-
-*Where:* Constructed (Facilities).
-
-A new facility (patch 4/21 maybe?) modeled after the infected Theta.
-
-{% endaethusitem %}
 {% aethusitem 'Biology Lab' %}
 
 *Where:* Constructed (Facilities).
@@ -294,7 +285,7 @@ Generates [Biomass](#biomass) over time. By the time you can build one of these,
 
 *Where:* Mined from Meteorite Nodes near Delta, or [prospected](#prospecting-bench) from a [Meteorite Geode](#meteorite-geode).
 
-Gemstones are for selling ($450 and up).
+Gemstones are for [selling](#trade-node-prices) ($450 and up).
 
 {% endaethusitem %}
 {% aethusitem 'Black Market' %}
@@ -314,7 +305,7 @@ A "jailbroken version of the Trade Node", according to the Resistance. This is w
 
 *Where:* Mined from nodes all over the Lost World, produced by the drill in the valley behind Epsilon, or [prospected](#prospecting-bench) from [Tangrite Geodes](#tangrite-geode).
 
-Gemstones are for selling ($1000 and up), or in this case, crafting [Tangrite Focusing Lenses](#focusing-lens).
+Gemstones are for [selling](#trade-node-prices) ($1000 and up), or in this case, crafting [Tangrite Focusing Lenses](#focusing-lens).
 
 {% endaethusitem %}
 {% aethusitem 'Bottled Water' %}
@@ -764,7 +755,7 @@ A MacGuffin that's part of the crafting puzzle for *Buried Memories*.
 
 *Where:* Mined from Wormwood Nodes on infected trees around Theta.
 
-Gemstones(...?) are for selling ($2000).
+Gemstones(...?) are for [selling](#trade-node-prices) ($2000).
 
 {% endaethusitem %}
 {% aethusitem 'Decompiler Info' %}
@@ -822,7 +813,7 @@ Used to produce [Depthane Bars](#depthane-bar) and [Magmasafe Material](#magmasa
 
 *Where:* Mined from nodes in the Magma Rifts near Rho; produced by drills between Rho and Tau, between Tau and Iota, and near Hades; or [prospected](#prospecting-bench) from [Depthane Geodes](#depthane-geode).
 
-Gemstones are for selling ($1600 and up) or for making [Focusing Lenses](#focusing-lens).
+Gemstones are for [selling](#trade-node-prices) ($1600 and up) or for making [Focusing Lenses](#focusing-lens).
 
 {% endaethusitem %}
 {% aethusitem 'Desk Lamp' %}
@@ -1520,7 +1511,7 @@ You'll run into lots of these used as waymarkers throughout your exploration. Yo
 
 *Where:* Mined from Greatwood Nodes on giant trees around Epsilon.
 
-Gemstones are for selling ($1300 and up).
+Gemstones are for [selling](#trade-node-prices) ($1300 and up).
 
 {% endaethusitem %}
 {% aethusitem "Loadmaster's Key", 'Loadmasters Key' %}
@@ -1743,7 +1734,7 @@ Used in tons and tons of different crafting and building projects. This is an en
 
 *Where:* Mined from Quarinium Nodes in the Magma Rifts, produced by the Omicron drill, or [prospected](#prospecting-bench) from [Quarinium Geodes](#quarinium-geode).
 
-Gemstones are for selling ($2000 and up) or for making [Focusing Lenses](#focusing-lens).
+Gemstones are for [selling](#trade-node-prices) ($2000 and up) or for making [Focusing Lenses](#focusing-lens).
 
 {% endaethusitem %}
 {% aethusitem 'Mining Explosives' %}
@@ -1871,7 +1862,7 @@ The Aethus version of an MRE (Meals Ready to Eat); highly preserved foodstuff th
 
 *Where:* Mined from several different nodes throughout the caves, produced by the Waterfall drill, or [prospected](#prospecting-bench) from [Kaloxite Geodes](#kaloxite-geode).
 
-Gemstones are for selling ($250 and up).
+Gemstones are for [selling](#trade-node-prices) ($250 and up).
 
 {% endaethusitem %}
 {% aethusitem 'Personal Keycard' %}
@@ -2161,7 +2152,7 @@ Awfully useful little buggers; they're a crucial crafting ingredient, especially
 
 *Where:* Mined from Gold and Jaspite nodes, or [prospected](#prospecting-bench) from [Gold Geodes](#gold-geode).
 
-Gemstones are for selling ($300 and up). **FIXME**: Trudy fetch quest?
+Gemstones are for [selling](#trade-node-prices) ($300 and up).
 
 {% endaethusitem %}
 {% aethusitem 'Silica' %}
@@ -2582,7 +2573,7 @@ Generally a better option than its [Horizontal](#horizontal-wind-turbine) siblin
 
 *Where:* Mined from Jaspite Nodes in the Lost World, produced by the Mu drill, or [prospected](#prospecting-bench) from [Jaspite Geodes](#jaspite-geode).
 
-Gemstones are for selling ($1300 and up) or for making [Focusing Lenses](#focusing-lens).
+Gemstones are for [selling](#trade-node-prices) ($1300 and up) or for making [Focusing Lenses](#focusing-lens).
 
 {% endaethusitem %}
 {% aethusitem 'Wall Light' %}

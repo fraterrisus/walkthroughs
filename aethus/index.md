@@ -63,6 +63,13 @@ The goal of the minigame is to extract the one (1) gemstone chip from inside the
 
 ## Game Data
 
+Check out the other pages of this guide, all linked from the navbar at the top of the page.
+
+- The [Items](/aethus/items) page has details about every item in the game as well as most Constructions, including where you find them (or how you get the blueprint), the crafting cost (if any), and what you can do with them.
+- The [Crafting](/aethus/crafting) page has every recipe available to the various crafting and processing facilities.
+- The [Mining](/aethus/mining) page lists everything you can mine, collect, and fish, organized by game region. It also includes information on every mining drill and what object is required to enable it.
+- The [Missions](/aethus/quests) page lists every mission in the game, both main-line and side, in alphabetical order. Each mission includes the event that triggers it and an outline of the goal or goals of the mission.
+
 ### Trade Node Upgrades
 
 Upgrades that you can purchase from the [Trade Node](/aethus/items/#trade-node) that make you stronger and able to survive the underground territory for longer. Upgrades are additive; for example, each level of *Oxygen Filters* provides an additional halving of your oxygen consumption, and the tank capacity increases of *Air Tank Expansion* stack together.
@@ -988,15 +995,15 @@ That being said, it doesn't much matter which order we do these in; our next ste
 
 We'll do Theta first just because it's more interesting, and because we can clean it out and mark it done. Make your way back via the front door of Epsilon. When you get back to the central room, use an Injector before you step through the door marked "Bio Research". The biological specimens and datapad log entries in here really are fascinating, but it behooves you to collect them and not read them while you're powering through. You'll have plenty of time; get in and get the stuff, and you can stop and stare at the equipment on your way back out. Also, you can zap anything that's pulsating with Roland's mining laser, and there's a chance it will shed loose Mycelial Biomass at you.
 
-There's a working [Biology Lab]() bench in the first room, not that it does you any good down here. (I suppose you could have brought everything you needed to craft *more* Injectors...?) You can scavenge a [Health Injector]() and a couple of [Packaged Foodstuffs](). The datapad has another journal entry from Dr. Tai; we found Entry One and Entry Three before, this is Entry Two. The hallway is empty, and apart from some dialogue so is the corner room with the DNA sequencing tech that you can't interact with.
+There's a working [Biology Lab](/aethus/items/#biology-lab) bench in the first room, not that it does you any good down here. (I suppose you could have brought everything you needed to craft *more* Injectors...?) You can scavenge a [Health Injector](/aethus/items/#injector) and a couple of [Packaged Foodstuffs](/aethus/items/#packaged-foodstuffs). The datapad has another journal entry from Dr. Tai; we found Entry One and Entry Three before, this is Entry Two. The hallway is empty, and apart from some dialogue so is the corner room with the DNA sequencing tech that you can't interact with.
 
-The Research Lab (look, it's a Greenhouse Habitat) is where it's at: a [Nutrient Bar](), a [large Terraforming Charge](), the blueprint for the [Strength Injector](), an [Empty Injector](), and a couple of [Medical Kits]().
+The Research Lab (look, it's a Greenhouse Habitat) is where it's at: a [Nutrient Bar](/aethus/items/#nutrient-bar), a [large Terraforming Charge](/aethus/items/#terraforming-charge), the blueprint for the [Strength Injector](/aethus/items/#injector), an [Empty Injector](/aethus/items/#injector), and a couple of [Medical Kits](/aethus/items/#medical-supplies).
 
 To get into back room you'll need to burn your first Herbicide Charge, which is why you found one here on our first trip. But you'll find a [Credit Chip](/aethus/items/#arc-credit-chip), another customization blueprint, the fourth and final log entry from Dr. Tai on the computer, and the blueprint for the [Large Grow Bed](/aethus/items/#grow-bed). It's a little bit of a shame that you *had* to purchase the Small Grow Bed blueprint in order to make it this far, but it's a nice reward regardless, and it's how you complete [*Absolute Power Corrupts*](/aethus/quests/#absolute-power-corrupts).
 
-On that note, consider the tradeoffs of the Small and Large Grow Beds. The Large bed gives you four slots for 3 Power consumption, but you need to craft [Advanced Electronics]() to build it. The Small bed gives two slots for 2 Power, but only takes [Basic Electronics](). Depending on how hard up you are on [Tangrite Bars]() and how much spare Power production you have, more Small beds might be a better choice than fewer Large beds.
+On that note, consider the tradeoffs of the Small and Large Grow Beds. The Large bed gives you four slots for 3 Power consumption, but you need to craft [Advanced Electronics](/aethus/items/#advanced-electronics) to build it. The Small bed gives two slots for 2 Power, but only takes [Basic Electronics](/aethus/items/#basic-electronics). Depending on how hard up you are on [Tangrite Bars](/aethus/items/#tangrite-bar) and how much spare Power production you have, more Small beds might be a better choice than fewer Large beds.
 
-Anyway, you're really here for the bunker. [Credit Chips]() abound (like, a *lot* of Credit Chips), plus a [large Bottled Water](), a [model 1 Oxygen Dome](), a couple of [Smart Glowsticks](), and — aha! — **Ncuti Sinclair**'s keycard.
+Anyway, you're really here for the bunker. [Credit Chips](/aethus/items/#arc-credit-chip) abound (like, a *lot* of Credit Chips), plus a [large Bottled Water](/aethus/items/#bottled-water), a [model 1 Oxygen Dome](/aethus/items/#oxygen-dome), a couple of [Smart Glowsticks](/aethus/items/#glowstick), and — aha! — **Ncuti Sinclair**'s keycard.
 
 > #17-T-2 — Key to a Cure
 
@@ -1010,15 +1017,15 @@ People seem weirdly obsessed with the Lifeshrooms. I guess they smell really goo
 
 > #17-M-2 — Weedkiller
 
-**Lisa Chapman** is in here, and so is her keycard (along with a [Power Cell]()). Maeve triumphantly reminds you that you have all the keycards now, so the next stop is the Undersea Dam.
+**Lisa Chapman** is in here, and so is her keycard (along with a [Power Cell](/aethus/items/#power-cell)). Maeve triumphantly reminds you that you have all the keycards now, so the next stop is the Undersea Dam.
 
-There's also, of course, the usual credit chips and snacks (two [Nutrient Bars](), two [small Water Bottles](), and some [Solazine Tablets]()). Don't miss the spare [Servomotor](/aethus/items/#servomotor) near the crate, too. Some [Advanced Electronics](/aethus/items/#advanced-electronics) and a [Swamp Geode](/aethus/items/#swamp-geode) round out the swag in here.
+There's also, of course, the usual credit chips and snacks (two [Nutrient Bars](/aethus/items/#nutrient-bar), two [small Water Bottles](/aethus/items/#water-bottle), and some [Solazine Tablets](/aethus/items/#solazine-tablets)). Don't miss the spare [Servomotor](/aethus/items/#servomotor) near the crate, too. Some [Advanced Electronics](/aethus/items/#advanced-electronics) and a [Swamp Geode](/aethus/items/#swamp-geode) round out the swag in here.
 
 > #18 — Triumvirate
 
 Go ahead and drop one last Herbicide charge and walk down the hall towards the Reactor room in order to update the mission goals for [*The Inner Glow*](/aethus/quests/#the-inner-glow). You won't be able to get through the door yet, because it's locked through some other system. What system, you may ask...? Well, we'll find out in a moment. Listen closely to the conversation between Stanley, Roland, and Maeve; Stanley drops a couple more hints about the Tear Paper protocol, and we've pieced together enough of the story of the bunkers that things are starting to become at least a little bit more clear.
 
-You can go through Crew Quarters A now and clear out a few more rooms. **Ncuti Sinclair**'s quarters have some [ARCola](/aethus/items/#arcola), a [Strength Injector](/aethus/items/#injector), an [Oxygen Injector](/aethus/items/#injector), and the crafting blueprint for the same. **Lisa Chapman**'s room has a customization blueprint, a locked(!) crate that you can't open now but you'll be able to very soon, a [large Bottled Water](), some [Advanced Electronics](/aethus/items/#advanced-electronics), and the blueprint for the [Vertical Wind Turbine](/aethus/items/#vertical-wind-turbine) which would be nice if we didn't already have Solar Panels.
+You can go through Crew Quarters A now and clear out a few more rooms. **Ncuti Sinclair**'s quarters have some [ARCola](/aethus/items/#arcola), a [Strength Injector](/aethus/items/#injector), an [Oxygen Injector](/aethus/items/#injector), and the crafting blueprint for the same. **Lisa Chapman**'s room has a customization blueprint, a locked(!) crate that you can't open now but you'll be able to very soon, a [large Bottled Water](/aethus/items/#bottled-water), some [Advanced Electronics](/aethus/items/#advanced-electronics), and the blueprint for the [Vertical Wind Turbine](/aethus/items/#vertical-wind-turbine) which would be nice if we didn't already have Solar Panels.
 
 ### Lost World: Undersea Dam
 

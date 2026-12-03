@@ -38,7 +38,7 @@ Quantities in parentheses reflect the discount you get for placing your workbenc
 | 1x Basic Electronics, 2x (1x) Kalynite Frame, 5x (3x) Solazine | 1x Power Cell              |
 | 1x Advanced Electronics, 2x (1x) Depthane Bar, 5x (3x) Camberflex | 1x High-Voltage Converter    |
 | 4x (3x) Kalynite Bar                                         | 1x Fuel Rod Mould          |
-| *2x (1x) Depthane Bar, 1x Crystal Electronics, 2x (1x) Power Cell, 2x Coolant, 3x (2x) Camberflex* | *1x Cognative Link Module* |
+| 2x (1x) Depthane Bar, 1x Crystal Electronics, 2x (1x) Power Cell, 2x Coolant, 3x (2x) Camberflex | 1x Cognitive Link Module |
 
 ### Electronics Workbench
 

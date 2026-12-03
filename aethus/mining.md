@@ -2,7 +2,7 @@
 
 *Aethus* is, at its core, a mining simulator. (Or a farm-and-craft game, if you prefer.) Since the main goal is to gather raw materials so you can process them into other things, learning which regions produce which raw materials is critical to beating the game.
 
-## Nodes and Collectables
+## Nodes and Collectibles
 
 The main method for collecting materials is to mine them from Nodes. Many other useful things, usually plant life, can be gathered straight off the ground.
 

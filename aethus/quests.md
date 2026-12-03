@@ -116,7 +116,7 @@ One other thing: if you gather a complete set of [Ancient Parts](), you can midd
 
 ## Deep Impact <!-- {.main_quest} -->
 
-*Trigger:* Find the elevator beyond Facility Alpha and examine the view.
+*Trigger:* Walk past the Facility Beta elevator and examine the view.
 
 *Goals:*
 
@@ -216,7 +216,7 @@ Bladestones can be somewhat tricky to find. Bladestone Nodes are obviously a gre
 
 ## Going Down <!-- {.side_quest} -->
 
-*Trigger:* Find the elevator beyond Facility Alpha and examine the view.
+*Trigger:* Find the broken elevator near Facility Beta.
 
 *Goal:* Find or craft a Power Cell and repair the elevator.
 

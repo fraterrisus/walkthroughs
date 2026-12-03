@@ -149,6 +149,12 @@ One other thing: if you gather a complete set of [Ancient Parts](), you can midd
 4. Construct a Matter Transporter using the blueprints from inside Chapman's crate.
 5. Teleport to "Omicron" using code `TP-0M1`.
 
+## The Final Countdown <!-- {.main_quest} -->
+
+*Trigger:* Complete [*Turning the Tables*](#turning-the-tables) by calling Trudy on the Covert Comms Antenna .
+
+*Goal:* Run like hell from Rho to the landing pad at Sigma and board the cargo drone.
+
 ## Finding the Cure <!-- {.side_quest} -->
 
 *Trigger:* Enter the infected portion of Facility Theta.
@@ -163,7 +169,7 @@ One other thing: if you gather a complete set of [Ancient Parts](), you can midd
 
 ## From Alpha to Omega <!-- {.main_quest} -->
 
-*Trigger:* Complete [Turning the Tables](#turning-the-tables) by flying the cargo drone from Sigma to Omega.
+*Trigger:* Complete [The Final Countdown](#the-final-countdown) by flying the cargo drone from Sigma to Omega.
 
 *Goals:*
 
@@ -176,7 +182,9 @@ One other thing: if you gather a complete set of [Ancient Parts](), you can midd
 1. Crawl through the ventilation system to reach the Aetherium research floor.
 1. Head towards the Primary Test Chamber, but detour to Test Control to unlock the door.
 1. Take Dr. Li's keycard from her body and visit her office.
-1. Deactivate the Tear Paper Protocol, then return to the Test Chamber to complete the game.
+1. Deactivate the Tear Paper Protocol.
+1. Listen to Grandad's fifth and final stub memory.
+1. Return to the Test Chamber to complete the game.
 
 ## Frontier Cooking <!-- {.side_quest} -->
 
@@ -319,7 +327,7 @@ Bladestones can be somewhat tricky to find. Bladestone Nodes are obviously a gre
 *Goals:*
 
 1. Transport yourself to Kryptos using the code `KRYP-VIP-1`.
-2. Explore Kryptos for answers.
+2. Explore Kryptos for answers. Download the data off another Gaia Data Server.
 3. Find a Credentials Terminal in the Medical Control room, use keycode `1234` on it, and print a keycard for Dr. Harlow.
 4. Enter the Medical Chief's office with the new keycard.
 5. Search the office console.
@@ -425,7 +433,7 @@ Meteorite, of course, can only be found in the area immediately around Delta.
 3. Craft an RTG Reactor Core, bring it to Lambda, and repair the reactor using the ARMS unit.
 4. Explore the rest of Lambda and find the plans for the Prospecting Bench.
 
-## Spring Fling <!-- {.seasonal_quest} -->
+## Spring Fling <!-- {.seasonal_quest} -->
 
 *Trigger*: A special Easter 2026 quest line. Shows up after you explore Iota then return to Tau.
 
@@ -472,7 +480,6 @@ Meteorite, of course, can only be found in the area immediately around Delta.
 4. Craft a Remote Restart Chip and insert it into the Covert Comms Antenna.
 5. Pull Stanley's AI core out of the Containment Facility.
 6. Use the Covert Comms Antenna to call Trudy.
-7. Run like hell to the landing pad at Sigma and board the cargo drone.
 
 ## Underground Expansion <!-- {.side_quest} -->
 
